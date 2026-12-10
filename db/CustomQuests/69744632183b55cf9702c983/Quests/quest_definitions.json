@@ -3702,6 +3702,338 @@
         "traderId": "69744632183b55cf9702c983",
         "type": "Exploration"
     },
+    "6b026f83e15e26da114c4e91": {
+        "QuestName": "Courtesy Call - Part 4",
+        "_id": "6b026f83e15e26da114c4e91",
+        "acceptPlayerMessage": "6b026f83e15e26da114c4e91 acceptPlayerMessage",
+        "acceptanceAndFinishingSource": "eft",
+        "arenaLocations": [],
+        "canShowNotificationsInGame": true,
+        "changeQuestMessageText": "6b026f83e15e26da114c4e91 changeQuestMessageText",
+        "completePlayerMessage": "6b026f83e15e26da114c4e91 completePlayerMessage",
+        "conditions": {
+            "AvailableForFinish": [
+                {
+                    "conditionType": "FindItem",
+                    "countInRaid": false,
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "6b026f84e15e26da114c4e93",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "197e9de8b31ba47ef2b7b6a1"
+                    ],
+                    "value": 1,
+                    "visibilityConditions": []
+                },
+                {
+                    "completeInSeconds": 0,
+                    "conditionType": "CounterCreator",
+                    "counter": {
+                        "conditions": [
+                            {
+                                "bodyPart": [],
+                                "compareMethod": ">=",
+                                "conditionType": "Kills",
+                                "daytime": {
+                                    "from": 0,
+                                    "to": 0
+                                },
+                                "distance": {
+                                    "compareMethod": ">=",
+                                    "value": 0
+                                },
+                                "dynamicLocale": false,
+                                "enemyEquipmentExclusive": [],
+                                "enemyEquipmentInclusive": [],
+                                "enemyHealthEffects": [],
+                                "id": "6b026f84e15e26da114c4e96",
+                                "resetOnSessionEnd": false,
+                                "savageRole": [],
+                                "target": "Savage",
+                                "value": 0,
+                                "weapon": [],
+                                "weaponCaliber": [],
+                                "weaponModsExclusive": [],
+                                "weaponModsInclusive": []
+                            },
+                            {
+                                "conditionType": "Location",
+                                "dynamicLocale": false,
+                                "id": "6b026f84e15e26da114c4e97",
+                                "target": [
+                                    "Shoreline"
+                                ]
+                            }
+                        ],
+                        "id": "6b026f84e15e26da114c4e95"
+                    },
+                    "doNotResetIfCounterCompleted": false,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "6b026f84e15e26da114c4e94",
+                    "index": 0,
+                    "isNecessary": false,
+                    "isResetOnConditionFailed": false,
+                    "oneSessionOnly": true,
+                    "parentId": "",
+                    "type": "Elimination",
+                    "value": 10,
+                    "visibilityConditions": []
+                },
+                {
+                    "conditionType": "HandoverItem",
+                    "dogtagLevel": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "6b026f84e15e26da114c4e98",
+                    "index": 0,
+                    "isEncoded": false,
+                    "maxDurability": 100,
+                    "minDurability": 0,
+                    "onlyFoundInRaid": true,
+                    "parentId": "",
+                    "target": [
+                        "197e9de8b31ba47ef2b7b6a1"
+                    ],
+                    "value": 1,
+                    "visibilityConditions": []
+                }
+            ],
+            "AvailableForStart": [
+                {
+                    "availableAfter": 0,
+                    "conditionType": "Quest",
+                    "dispersion": 0,
+                    "dynamicLocale": false,
+                    "globalQuestCounterId": "",
+                    "id": "6b026f84e15e26da114c4e92",
+                    "index": 0,
+                    "parentId": "",
+                    "status": [
+                        4
+                    ],
+                    "target": "6afeaf907133ee697372bbf9",
+                    "visibilityConditions": []
+                }
+            ],
+            "Fail": []
+        },
+        "declinePlayerMessage": "6b026f83e15e26da114c4e91 declinePlayerMessage",
+        "description": "6b026f83e15e26da114c4e91 description",
+        "failMessageText": "6b026f83e15e26da114c4e91 failMessageText",
+        "gameModes": [],
+        "image": "/files/quest/icon/59ca2e4186f77445e4732b22.jpg",
+        "instantComplete": false,
+        "isKey": false,
+        "location": "5704e554d2720bac5b8b456e",
+        "name": "6b026f83e15e26da114c4e91 name",
+        "note": "6b026f83e15e26da114c4e91 note",
+        "progressSource": "eft",
+        "rankingModes": [],
+        "restartable": false,
+        "rewards": {
+            "Fail": [],
+            "Started": [],
+            "Success": [
+                {
+                    "availableInGameEditions": [],
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "6b026f84e15e26da114c4e99",
+                    "isHidden": false,
+                    "type": "Experience",
+                    "unknown": false,
+                    "value": 19500
+                },
+                {
+                    "availableInGameEditions": [],
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "6b026f84e15e26da114c4e9a",
+                    "isHidden": false,
+                    "target": "69744632183b55cf9702c983",
+                    "type": "TraderStanding",
+                    "unknown": false,
+                    "value": 0.2
+                },
+                {
+                    "availableInGameEditions": [],
+                    "findInRaid": false,
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "6b026f84e15e26da114c4e9b",
+                    "isEncoded": false,
+                    "isHidden": false,
+                    "items": [
+                        {
+                            "_id": "6b026f84e15e26da114c4e9c",
+                            "_tpl": "5449016a4bdc2d6f028b456f",
+                            "upd": {
+                                "StackObjectsCount": 105000
+                            }
+                        }
+                    ],
+                    "target": "6b026f84e15e26da114c4e9c",
+                    "type": "Item",
+                    "unknown": false,
+                    "value": 105000
+                },
+                {
+                    "availableInGameEditions": [],
+                    "findInRaid": true,
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "6b026f84e15e26da114c4e9d",
+                    "isEncoded": false,
+                    "isHidden": false,
+                    "items": [
+                        {
+                            "_id": "6b026f84e15e26da114c4e9e",
+                            "_tpl": "59faff1d86f7746c51718c9c",
+                            "upd": {
+                                "SpawnedInSession": true,
+                                "StackObjectsCount": 2
+                            }
+                        }
+                    ],
+                    "target": "6b026f84e15e26da114c4e9e",
+                    "type": "Item",
+                    "unknown": false,
+                    "value": 2
+                },
+                {
+                    "availableInGameEditions": [],
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "a55027e816b2b92dd01d73ff",
+                    "isHidden": false,
+                    "items": [
+                        {
+                            "_id": "a550275e1ef6a91664f62391",
+                            "_tpl": "5c0e51be86f774598e797894"
+                        },
+                        {
+                            "_id": "a550275bdda794ed00c28f7a",
+                            "_tpl": "654a8b0b0337d53f9102c2ae",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Soft_armor_front"
+                        },
+                        {
+                            "_id": "a55027ec2aa8d0f22df2dee1",
+                            "_tpl": "654a8976f414fcea4004d78b",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Soft_armor_back"
+                        },
+                        {
+                            "_id": "a550275a01e45e08399f9ae4",
+                            "_tpl": "654a8b3df414fcea4004d78f",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Soft_armor_left"
+                        },
+                        {
+                            "_id": "a55027ca1970f2e552101b73",
+                            "_tpl": "654a8b80f414fcea4004d797",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "soft_armor_right"
+                        },
+                        {
+                            "_id": "a55027cc6dd1f0c5fd011c53",
+                            "_tpl": "654a8ae00337d53f9102c2aa",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Collar"
+                        },
+                        {
+                            "_id": "a55027fc02cae98d7575d0e8",
+                            "_tpl": "654a8bc5f414fcea4004d79b",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Groin"
+                        },
+                        {
+                            "_id": "a5502712307e0544a9f95a53",
+                            "_tpl": "656f603f94b480b8a500c0d6",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Front_plate"
+                        },
+                        {
+                            "_id": "a55027bb2754821ab0affdc5",
+                            "_tpl": "656efd66034e8e01c407f35c",
+                            "parentId": "a550275e1ef6a91664f62391",
+                            "slotId": "Back_plate"
+                        }
+                    ],
+                    "loyaltyLevel": 2,
+                    "target": "a550275e1ef6a91664f62391",
+                    "traderId": "69744632183b55cf9702c983",
+                    "type": "AssortmentUnlock",
+                    "unknown": false
+                },
+                {
+                    "availableInGameEditions": [],
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "a55027713110339d5525d536",
+                    "isHidden": false,
+                    "items": [
+                        {
+                            "_id": "a5502781f5a498b242ae9ff7",
+                            "_tpl": "5df8a4d786f77412672a1e3b"
+                        }
+                    ],
+                    "loyaltyLevel": 4,
+                    "target": "a5502781f5a498b242ae9ff7",
+                    "traderId": "69744632183b55cf9702c983",
+                    "type": "AssortmentUnlock",
+                    "unknown": false
+                },
+                {
+                    "availableInGameEditions": [],
+                    "gameMode": [
+                        "regular",
+                        "pve"
+                    ],
+                    "id": "a550275eb072466475d906fe",
+                    "isHidden": false,
+                    "items": [
+                        {
+                            "_id": "a55027d9074f2e12f6211dfe",
+                            "_tpl": "5bae13ded4351e44f824bf38"
+                        }
+                    ],
+                    "loyaltyLevel": 4,
+                    "target": "a55027d9074f2e12f6211dfe",
+                    "traderId": "69744632183b55cf9702c983",
+                    "type": "AssortmentUnlock",
+                    "unknown": false
+                }
+            ]
+        },
+        "secretQuest": false,
+        "side": "pmc",
+        "startedMessageText": "6b026f83e15e26da114c4e91 startedMessageText",
+        "status": 0,
+        "successMessageText": "6b026f83e15e26da114c4e91 successMessageText",
+        "traderId": "69744632183b55cf9702c983",
+        "type": "Completion"
+    },
     "6afeaf9133bb6de0ee92554e": {
         "QuestName": "Last Call",
         "_id": "6afeaf9133bb6de0ee92554e",
@@ -4647,337 +4979,5 @@
         "successMessageText": "6afeaf951086f357132cb2f2 successMessageText",
         "traderId": "69744632183b55cf9702c983",
         "type": "PickUp"
-    },
-    "6b026f83e15e26da114c4e91": {
-        "QuestName": "Courtesy Call - Part 4",
-        "_id": "6b026f83e15e26da114c4e91",
-        "acceptPlayerMessage": "6b026f83e15e26da114c4e91 acceptPlayerMessage",
-        "acceptanceAndFinishingSource": "eft",
-        "arenaLocations": [],
-        "canShowNotificationsInGame": true,
-        "changeQuestMessageText": "6b026f83e15e26da114c4e91 changeQuestMessageText",
-        "completePlayerMessage": "6b026f83e15e26da114c4e91 completePlayerMessage",
-        "conditions": {
-            "AvailableForFinish": [
-                {
-                    "conditionType": "FindItem",
-                    "countInRaid": false,
-                    "dogtagLevel": 0,
-                    "dynamicLocale": false,
-                    "globalQuestCounterId": "",
-                    "id": "6b026f84e15e26da114c4e93",
-                    "index": 0,
-                    "isEncoded": false,
-                    "maxDurability": 100,
-                    "minDurability": 0,
-                    "onlyFoundInRaid": true,
-                    "parentId": "",
-                    "target": [
-                        "197e9de8b31ba47ef2b7b6a1"
-                    ],
-                    "value": 1,
-                    "visibilityConditions": []
-                },
-                {
-                    "completeInSeconds": 0,
-                    "conditionType": "CounterCreator",
-                    "counter": {
-                        "conditions": [
-                            {
-                                "bodyPart": [],
-                                "compareMethod": ">=",
-                                "conditionType": "Kills",
-                                "daytime": {
-                                    "from": 0,
-                                    "to": 0
-                                },
-                                "distance": {
-                                    "compareMethod": ">=",
-                                    "value": 0
-                                },
-                                "dynamicLocale": false,
-                                "enemyEquipmentExclusive": [],
-                                "enemyEquipmentInclusive": [],
-                                "enemyHealthEffects": [],
-                                "id": "6b026f84e15e26da114c4e96",
-                                "resetOnSessionEnd": false,
-                                "savageRole": [],
-                                "target": "Savage",
-                                "value": 0,
-                                "weapon": [],
-                                "weaponCaliber": [],
-                                "weaponModsExclusive": [],
-                                "weaponModsInclusive": []
-                            },
-                            {
-                                "conditionType": "Location",
-                                "dynamicLocale": false,
-                                "id": "6b026f84e15e26da114c4e97",
-                                "target": [
-                                    "Shoreline"
-                                ]
-                            }
-                        ],
-                        "id": "6b026f84e15e26da114c4e95"
-                    },
-                    "doNotResetIfCounterCompleted": false,
-                    "dynamicLocale": false,
-                    "globalQuestCounterId": "",
-                    "id": "6b026f84e15e26da114c4e94",
-                    "index": 0,
-                    "isNecessary": false,
-                    "isResetOnConditionFailed": false,
-                    "oneSessionOnly": true,
-                    "parentId": "",
-                    "type": "Elimination",
-                    "value": 10,
-                    "visibilityConditions": []
-                },
-                {
-                    "conditionType": "HandoverItem",
-                    "dogtagLevel": 0,
-                    "dynamicLocale": false,
-                    "globalQuestCounterId": "",
-                    "id": "6b026f84e15e26da114c4e98",
-                    "index": 0,
-                    "isEncoded": false,
-                    "maxDurability": 100,
-                    "minDurability": 0,
-                    "onlyFoundInRaid": true,
-                    "parentId": "",
-                    "target": [
-                        "197e9de8b31ba47ef2b7b6a1"
-                    ],
-                    "value": 1,
-                    "visibilityConditions": []
-                }
-            ],
-            "AvailableForStart": [
-                {
-                    "availableAfter": 0,
-                    "conditionType": "Quest",
-                    "dispersion": 0,
-                    "dynamicLocale": false,
-                    "globalQuestCounterId": "",
-                    "id": "6b026f84e15e26da114c4e92",
-                    "index": 0,
-                    "parentId": "",
-                    "status": [
-                        4
-                    ],
-                    "target": "6afeaf907133ee697372bbf9",
-                    "visibilityConditions": []
-                }
-            ],
-            "Fail": []
-        },
-        "declinePlayerMessage": "6b026f83e15e26da114c4e91 declinePlayerMessage",
-        "description": "6b026f83e15e26da114c4e91 description",
-        "failMessageText": "6b026f83e15e26da114c4e91 failMessageText",
-        "gameModes": [],
-        "image": "/files/quest/icon/59ca2e4186f77445e4732b22.jpg",
-        "instantComplete": false,
-        "isKey": false,
-        "location": "5704e554d2720bac5b8b456e",
-        "name": "6b026f83e15e26da114c4e91 name",
-        "note": "6b026f83e15e26da114c4e91 note",
-        "progressSource": "eft",
-        "rankingModes": [],
-        "restartable": false,
-        "rewards": {
-            "Fail": [],
-            "Started": [],
-            "Success": [
-                {
-                    "availableInGameEditions": [],
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "6b026f84e15e26da114c4e99",
-                    "isHidden": false,
-                    "type": "Experience",
-                    "unknown": false,
-                    "value": 19500
-                },
-                {
-                    "availableInGameEditions": [],
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "6b026f84e15e26da114c4e9a",
-                    "isHidden": false,
-                    "target": "69744632183b55cf9702c983",
-                    "type": "TraderStanding",
-                    "unknown": false,
-                    "value": 0.2
-                },
-                {
-                    "availableInGameEditions": [],
-                    "findInRaid": false,
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "6b026f84e15e26da114c4e9b",
-                    "isEncoded": false,
-                    "isHidden": false,
-                    "items": [
-                        {
-                            "_id": "6b026f84e15e26da114c4e9c",
-                            "_tpl": "5449016a4bdc2d6f028b456f",
-                            "upd": {
-                                "StackObjectsCount": 105000
-                            }
-                        }
-                    ],
-                    "target": "6b026f84e15e26da114c4e9c",
-                    "type": "Item",
-                    "unknown": false,
-                    "value": 105000
-                },
-                {
-                    "availableInGameEditions": [],
-                    "findInRaid": true,
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "6b026f84e15e26da114c4e9d",
-                    "isEncoded": false,
-                    "isHidden": false,
-                    "items": [
-                        {
-                            "_id": "6b026f84e15e26da114c4e9e",
-                            "_tpl": "59faff1d86f7746c51718c9c",
-                            "upd": {
-                                "SpawnedInSession": true,
-                                "StackObjectsCount": 2
-                            }
-                        }
-                    ],
-                    "target": "6b026f84e15e26da114c4e9e",
-                    "type": "Item",
-                    "unknown": false,
-                    "value": 2
-                },
-                {
-                    "availableInGameEditions": [],
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "a55027e816b2b92dd01d73ff",
-                    "isHidden": false,
-                    "items": [
-                        {
-                            "_id": "a550275e1ef6a91664f62391",
-                            "_tpl": "5c0e51be86f774598e797894"
-                        },
-                        {
-                            "_id": "a550275bdda794ed00c28f7a",
-                            "_tpl": "654a8b0b0337d53f9102c2ae",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Soft_armor_front"
-                        },
-                        {
-                            "_id": "a55027ec2aa8d0f22df2dee1",
-                            "_tpl": "654a8976f414fcea4004d78b",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Soft_armor_back"
-                        },
-                        {
-                            "_id": "a550275a01e45e08399f9ae4",
-                            "_tpl": "654a8b3df414fcea4004d78f",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Soft_armor_left"
-                        },
-                        {
-                            "_id": "a55027ca1970f2e552101b73",
-                            "_tpl": "654a8b80f414fcea4004d797",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "soft_armor_right"
-                        },
-                        {
-                            "_id": "a55027cc6dd1f0c5fd011c53",
-                            "_tpl": "654a8ae00337d53f9102c2aa",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Collar"
-                        },
-                        {
-                            "_id": "a55027fc02cae98d7575d0e8",
-                            "_tpl": "654a8bc5f414fcea4004d79b",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Groin"
-                        },
-                        {
-                            "_id": "a5502712307e0544a9f95a53",
-                            "_tpl": "656f603f94b480b8a500c0d6",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Front_plate"
-                        },
-                        {
-                            "_id": "a55027bb2754821ab0affdc5",
-                            "_tpl": "656efd66034e8e01c407f35c",
-                            "parentId": "a550275e1ef6a91664f62391",
-                            "slotId": "Back_plate"
-                        }
-                    ],
-                    "loyaltyLevel": 2,
-                    "target": "a550275e1ef6a91664f62391",
-                    "traderId": "69744632183b55cf9702c983",
-                    "type": "AssortmentUnlock",
-                    "unknown": false
-                },
-                {
-                    "availableInGameEditions": [],
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "a55027713110339d5525d536",
-                    "isHidden": false,
-                    "items": [
-                        {
-                            "_id": "a5502781f5a498b242ae9ff7",
-                            "_tpl": "5df8a4d786f77412672a1e3b"
-                        }
-                    ],
-                    "loyaltyLevel": 4,
-                    "target": "a5502781f5a498b242ae9ff7",
-                    "traderId": "69744632183b55cf9702c983",
-                    "type": "AssortmentUnlock",
-                    "unknown": false
-                },
-                {
-                    "availableInGameEditions": [],
-                    "gameMode": [
-                        "regular",
-                        "pve"
-                    ],
-                    "id": "a550275eb072466475d906fe",
-                    "isHidden": false,
-                    "items": [
-                        {
-                            "_id": "a55027d9074f2e12f6211dfe",
-                            "_tpl": "5bae13ded4351e44f824bf38"
-                        }
-                    ],
-                    "loyaltyLevel": 4,
-                    "target": "a55027d9074f2e12f6211dfe",
-                    "traderId": "69744632183b55cf9702c983",
-                    "type": "AssortmentUnlock",
-                    "unknown": false
-                }
-            ]
-        },
-        "secretQuest": false,
-        "side": "pmc",
-        "startedMessageText": "6b026f83e15e26da114c4e91 startedMessageText",
-        "status": 0,
-        "successMessageText": "6b026f83e15e26da114c4e91 successMessageText",
-        "traderId": "69744632183b55cf9702c983",
-        "type": "Completion"
     }
 }
