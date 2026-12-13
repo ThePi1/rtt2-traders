@@ -3156,7 +3156,7 @@
         "type": "Elimination"
     },
     "6a1355ee8c34ba4a387cd025": {
-        "QuestName": "Take the fight to the Humane Society",
+        "QuestName": "Take the Fight to the Humane Society",
         "_id": "6a1355ee8c34ba4a387cd025",
         "acceptPlayerMessage": "6a1355ee8c34ba4a387cd025 acceptPlayerMessage",
         "acceptanceAndFinishingSource": "eft",
