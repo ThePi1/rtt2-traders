@@ -169,6 +169,46 @@ The story (Q) is split into four acts. Each act ends in a finale arc, and the fi
 
 **Domain Expansion in waves.** L33–L57 open with L32 as before. L60–L84 also need Q20, and L87–L117 also need Q25. L120 Ace's Legacy needs Q30, so it's post-game.
 
+## Trader loyalty
+
+Every RTT2 trader uses the same loyalty levels:
+
+| LL | Level | Standing | Sales (RUB traders) | Atlas (USD) | Weiss (EUR) |
+| --- | --- | --- | --- | --- | --- |
+| 2 | 15 | 1.0 | 150,000 | 1,250 | 1,100 |
+| 3 | 25 | 2.0 | 500,000 | 4,150 | 3,750 |
+| 4 | 35 | 3.0 | 1,000,000 | 8,250 | 7,500 |
+
+Atlas trades in dollars and Weiss in euros. Xiaoming sells both currencies at LL1, at 136 ₽ per dollar and 158 ₽ per euro.
+
+**Standing from quests.** Only a trader's own quests give that trader standing. The exception is Chimera, whose story standing comes from the act finales. "Story" quests are those Q30 needs through the act gates. Each trader's story quests add up to about 4.0, so a player reaches LL4 with about 70–88% of them done. Side quests add a buffer on top.
+
+| Trader | Per story quest | Per side quest | Story total | With side quests |
+| --- | --- | --- | --- | --- |
+| Chimera | Q4–Q15 (except Q9) +0.05; Q16 +0.5; Q20 +1.0; Q25 +1.0; Q26 +0.5; C10 +0.25 | Q9 and the other C quests +0.05 | 3.80 | 4.80 |
+| Xiaoming | +0.16 | — | 4.00 | 4.00 |
+| Atlas | +0.14 | — | 4.20 | 4.20 |
+| Price | +0.20 | — | 4.00 | 4.00 |
+| Needle | +0.27 | N1, N2 +0.15 | 4.05 | 4.35 |
+| Weiss | +0.33 | S2–S4, S7, S8, S14–S17 +0.10 | 3.96 | 4.86 |
+| Voron | +0.20 | — | 4.00 | 4.00 |
+
+**When each LL arrives** (story quests only; the level requirement can hold it back further):
+
+| Trader | LL2 | LL3 | LL4 |
+| --- | --- | --- | --- |
+| Chimera | Q16 (end of Act I) | Q20 (end of Act II) | Q25 (end of Act III) |
+| Price | P5 (Act I) | P10 (Act II) | P15 (Act III) |
+| Xiaoming | X7 (Act II) | X16 (Act III) | X15 (Act IV) |
+| Atlas | A8 (Act II) | A15 (Act III) | A19 (Act IV) |
+| Needle | N6 (Act II) | N10 (Act III) | N14 (Act IV) |
+| Weiss | S9 (Act II) | S12 (Act IV; Act II with side quests) | S19 (Act IV) |
+| Voron | V5 (Act III) | V10 (Act III) | V15 (Act IV) |
+
+From quest XP alone, players reach about level 18, 26, 33 and 40 by the end of Acts I–IV. **L32 Domain Expansion** needs LL2 with every trader except Voron, so it finishes around the middle of Act II.
+
+**Trader stock.** What each trader sells, and which quests unlock what, is in [ASSORTS.md](ASSORTS.md). `tools/build_assorts.py` writes it into the assorts, quest assorts and `AssortmentUnlock` rewards, so a quest's Reward column here doesn't list those unlocks.
+
 ## Storyteller side lines (L)
 
 | ID | Trader | Quest | Tasks | Unlocked by | Reward | Quest id | Status | Notes |
@@ -205,7 +245,7 @@ The story (Q) is split into four acts. Each act ends in a finale arc, and the fi
 | L29 | Storyteller | Ammo Lover | Handover 8 boxes FIR ammo | L27 | XP | `6a0bb9e8255fe4bc50f25853` | Audited | Dialed In - Part 3 |
 | L30 | Storyteller | Back To Basics | Kill 4 PMCs, 4 Scav with a pistol on Shoreline | L1 |  | `6a0bbb85255fe4bc50f2585a` | Audited | Rest In Pieces |
 | L31 | Storyteller | Broad Consensus | Reach rep 2 with all new traders (minus Storyteller) | Q19 |  |  | Skipped | Skipped: intentional, it repeats L32 Domain Expansion by design.; Bullet Hose |
-| L32 | Storyteller | Domain Expansion | Reach lv2 rep with all modded traders | Q14 | Unlock all below pt.1 quests, 10k XP | `69f94677a49a5754e709dbae` | Audited | Sheet said "not working": it needs LL2 with Atlas, Needle and Price, who had no quests to raise standing. Reachable once their quests are built.; Sheet: not working |
+| L32 | Storyteller | Domain Expansion | Reach lv2 rep with all modded traders | Q14 | Unlock all below pt.1 quests, 10k XP | `69f94677a49a5754e709dbae` | Audited | Sheet said "not working": it needs LL2 with Atlas, Needle and Price, who had no quests to raise standing. Reachable once their quests are built.; Sheet: not working; Now needs LL2 with Chimera, Price, Atlas, Xiaoming, Needle and Weiss. The Voron condition was removed, since he only opens after Q20. Expected to finish mid Act II: see [Trader loyalty](#trader-loyalty). |
 | L33 | Storyteller | Live, Laugh, Love - Part 1 | Turn in FIR: 2x Air Filter, 3x GPU, 5x Hose, 5x ES Lamp | L32 | Hideout Management levels | `69f94739a49a5754e709dbb8` | Audited |  |
 | L34 | Storyteller | Live, Laugh, Love - Part 2 | Turn in FIR: 2x AESA, 7x Screws, 7x Bolt, 1x Intelligence Folder, 2x Iskra | L33 | Hideout Management levels | `69f94af1a49a5754e709dbbe` | Audited | Fixed: asks for 2 Iskra (was 1), found in raid (`a2cf888`). |
 | L35 | Storyteller | Live, Laugh, Love - Part 3 | Turn in FIR: 1x Vertex, 2x Blue Intelligence, 1x MCC, 4x Toolset, 2x LEDX | L34 | Hideout Management levels (max out) | `69f94bf2a49a5754e709dbc5` | Audited | "MCC" is the Advanced current converter, as intended. |
@@ -310,7 +350,7 @@ The story (Q) is split into four acts. Each act ends in a finale arc, and the fi
 | Q9 | Chimera | Time to Get Settled | Find FIR 2 nuts, 2 bolts, toolset | Q6 | 2500XP, 500 USD, 500 EUR | `69ce8e2896b54ce3c6d1fa2d` | Audited | Design says 500 USD and 500 EUR; built with 250 each. Left as built. |
 | Q10 | Chimera | Load-Bearing Citizen - Part 1 | Find and turn in FIR 2 weapons parts, 3 handguard, 2 grip, Find ground zero weapon bench, machine gun overwatching construction site | Q6 | 5000 XP | `69cedc2dd2a219c316eb1c1e` | Needs check | Fixed: had no start condition; unlocks after Q6 (`8869a47`). Zone `z_q10_gzbench` may be too high to reach. See Check in game. |
 | Q11 | Chimera | Load-Bearing Citizen - Part 2 | Hand over: 2 ADAR fir, 1 M4 fir | Q10 | 4500 XP, unlock Atlas | `69cedf01e4cc2cc2742682e2` | Audited |  |
-| Q12 | Chimera | Long Time, No See | Find and Turn in 1 Intel Folder | Q6 | 10000 XP, Unlock Xiaoming | `69cee1057c3c785e39999475` | Audited | Fixed: had no start condition; unlocks after Q6 (`8869a47`). |
+| Q12 | Chimera | Long Time, No See | Find and Turn in 1 Intel Folder | Q6 | 10000 XP, Unlock Xiaoming | `69cee1057c3c785e39999475` | Audited | Fixed: had no start condition; unlocks after Q6 (`8869a47`).; Icon: pointed at a custom image the mod never had, so it now uses vanilla's Friend From the West icon. |
 | Q13 | Chimera | Timmy or Stimmy? | Find and Turn in 3 morphine | Q6 | 4800 XP, Unlock Needle | `69cee334142467411393bf91` | Audited |  |
 | Q14 | Chimera | The Laboratory | Transit from Customs to Factory, Transit from Factory to Labs, Survive and Extract from Labs | LVL15, Q6, F4, P5, A5, X6, N3 | 5000 XP, Labs Card | `69f27eed7d8e3164fcee106a` | Audited | Finale arc: XP raised from 5,000 to 10,000. |
 | Q15 | Chimera | Big Brained | Find Documents regarding labs personnel. Streets terragroup office | Q14 | 6500 XP, 100k RUB | `69f2c4dc5154f1f35e108593` | Audited | Sheet: item spawn is a little glitchy |
@@ -328,7 +368,7 @@ The story (Q) is split into four acts. Each act ends in a finale arc, and the fi
 | Q27 | Storyteller | Purgatory | Survive and Extract any map | Q26 | XP | `6a08be635562066cb549e1bc` | Audited | Finale arc: XP raised from 1,000 to 10,000. |
 | Q28 | Storyteller | Refusal | Kill 20 PMC | Q27 | XP, Demon Stim | `6a08bea35562066cb549e1c1` | Audited | Sheet: 28/29 must fail if other is completed |
 | Q29 | Storyteller | Acceptance | Turn in 100 Items | Q27 | XP, Angel Stim | `6a08bf145562066cb549e1c7` | Audited |  |
-| Q30 | Storyteller | Thank You For Playing | Turn in 1 RUB | Q28 (completed or failed), Q29 (completed or failed) | XP, 1 Bitcoin | `6a08bfb85562066cb549e1cb` | Audited | Reward: 100,000 XP. |
+| Q30 | Storyteller | Thank You For Playing | Turn in 1 RUB | Q28 (completed or failed), Q29 (completed or failed) | XP, 1 Bitcoin | `6a08bfb85562066cb549e1cb` | Audited | Reward: 100,000 XP.; Icon: pointed at a custom image the mod never had, so it now uses vanilla's The Price of Independence icon. |
 
 ## Chimera (C)
 
@@ -372,7 +412,7 @@ The story (Q) is split into four acts. Each act ends in a finale arc, and the fi
 | F11 | Fence | Sacramentum | Plant 1 M4 on Woods cultist site 1, plant rooster in Shoreline cultist church | F10, Q20 | 6000 XP, .10 Fence Rep | `69d2b9049e4d407d16211b15` | Needs check | Fixed: its Shoreline zone shared the id `F5_2` with Prison Corridor's Streets zone; renamed `F11_2` (`04b4949`). |
 | F12 | Fence | White Whale | Kill Kollantay | F11 | 12000 XP, .65 Fence Rep | `69d2ba09925d6e3592c00dd2` | Audited | Standing 0.95, design 0.65. Left as built. |
 | F13 | Fence | Neronian Debasement | Give Fence 2000 USD, 2000 Euro, 1M RUB | F12, P6 | 6500 XP, .40 Fence Rep | `69d2bbd26b10b0f1eed6a2ab` | Audited |  |
-| F14 | Fence | The Crying of Lot 49 | Plant intelligence in the potted plant in Streets Financial locked room (financial institution locked office key) (F14_1), and the Streets real estate locked room (real estate agency office room key) (F14_2). Kill Reshala. Next, mark 4 different grafitti: Big skelly (F4_3), Outside of Mechanics (F14_4), Big Kitty (F14_5), Big Panda (F14_6) in customs, survive and extract. Then, in different raid, plant a gold chain at ambulance in backyard of Sanitars House in Shoreline (F14_7). Kill Sanitar. | F13 | 15000 XP, 2 Fence Rep | `69d2bd9aae6b63b659469685` | Audited |  |
+| F14 | Fence | The Crying of Lot 49 | Plant intelligence in the potted plant in Streets Financial locked room (financial institution locked office key) (F14_1), and the Streets real estate locked room (real estate agency office room key) (F14_2). Kill Reshala. Next, mark 4 different grafitti: Big skelly (F4_3), Outside of Mechanics (F14_4), Big Kitty (F14_5), Big Panda (F14_6) in customs, survive and extract. Then, in different raid, plant a gold chain at ambulance in backyard of Sanitars House in Shoreline (F14_7). Kill Sanitar. | F13 | 15000 XP, 2 Fence Rep | `69d2bd9aae6b63b659469685` | Audited | Icon: pointed at a custom image the mod never had, so it now uses vanilla's Big Sale icon. |
 
 ## Atlas (A)
 
