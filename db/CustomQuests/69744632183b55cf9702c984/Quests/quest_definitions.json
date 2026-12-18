@@ -2360,38 +2360,7 @@
                     "parentId": "",
                     "type": "Elimination",
                     "value": 4,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb13d0b3253232fabbc72",
-                            "target": "6afeb13d0b3253232fabbc6c"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb13d0b3253232fabbc73",
-                            "target": "6afeb13d0b3253232fabbc6d"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb13d0b3253232fabbc74",
-                            "target": "6afeb13d0b3253232fabbc6e"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb13d0b3253232fabbc75",
-                            "target": "6afeb13d0b3253232fabbc6f"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb13d0b3253232fabbc76",
-                            "target": "6afeb13d0b3253232fabbc70"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb13d0b3253232fabbc77",
-                            "target": "6afeb13d0b3253232fabbc71"
-                        }
-                    ]
+                    "visibilityConditions": []
                 }
             ],
             "AvailableForStart": [
@@ -3800,13 +3769,7 @@
                         "69afb77d9bd526e56c0c34d7"
                     ],
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb1478cdb28cc9fa9b95f",
-                            "target": "6afeb1478cdb28cc9fa9b95d"
-                        }
-                    ]
+                    "visibilityConditions": []
                 },
                 {
                     "completeInSeconds": 0,
@@ -3844,13 +3807,7 @@
                     "parentId": "",
                     "type": "Completion",
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeb1478cdb28cc9fa9b960",
-                            "target": "6afeb1478cdb28cc9fa9b95e"
-                        }
-                    ]
+                    "visibilityConditions": []
                 },
                 {
                     "conditionType": "HandoverItem",

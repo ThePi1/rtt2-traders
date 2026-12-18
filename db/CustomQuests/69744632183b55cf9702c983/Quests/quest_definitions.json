@@ -1036,28 +1036,7 @@
                     "parentId": "",
                     "type": "Elimination",
                     "value": 5,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeaf802f64c84788159748",
-                            "target": "6afeaf802f64c84788159744"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeaf802f64c84788159749",
-                            "target": "6afeaf802f64c84788159745"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeaf802f64c8478815974a",
-                            "target": "6afeaf802f64c84788159746"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeaf802f64c8478815974b",
-                            "target": "6afeaf802f64c84788159747"
-                        }
-                    ]
+                    "visibilityConditions": []
                 }
             ],
             "AvailableForStart": [
@@ -4366,18 +4345,7 @@
                         "5991b51486f77447b112d44f"
                     ],
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeaf931cf748b4f280276e",
-                            "target": "6afeaf931cf748b4f280276c"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeaf931cf748b4f280276f",
-                            "target": "6afeaf931cf748b4f280276d"
-                        }
-                    ],
+                    "visibilityConditions": [],
                     "zoneId": "P18"
                 }
             ],

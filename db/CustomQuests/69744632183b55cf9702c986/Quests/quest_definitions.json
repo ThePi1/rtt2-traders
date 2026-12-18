@@ -4401,13 +4401,7 @@
                         "5991b51486f77447b112d44f"
                     ],
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afead0e1fb1863eb6a1b871",
-                            "target": "6afead0e1fb1863eb6a1b86f"
-                        }
-                    ],
+                    "visibilityConditions": [],
                     "zoneId": "A20_1"
                 },
                 {
@@ -4442,13 +4436,7 @@
                         "5991b51486f77447b112d44f"
                     ],
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afead0e1fb1863eb6a1b872",
-                            "target": "6afead0e1fb1863eb6a1b870"
-                        }
-                    ],
+                    "visibilityConditions": [],
                     "zoneId": "A20_2"
                 }
             ],
@@ -5608,23 +5596,7 @@
                     "parentId": "",
                     "type": "Completion",
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeadae24543451782f7b21",
-                            "target": "6afeadae24543451782f7b1b"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeadae24543451782f7b22",
-                            "target": "6afeadae24543451782f7b1c"
-                        },
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeadae24543451782f7b23",
-                            "target": "6afeadae24543451782f7b1d"
-                        }
-                    ]
+                    "visibilityConditions": []
                 },
                 {
                     "conditionType": "FindItem",
@@ -5643,13 +5615,7 @@
                         "69b4d5c725998b5696dcaf77"
                     ],
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeadae24543451782f7b24",
-                            "target": "6afeadae24543451782f7b1e"
-                        }
-                    ]
+                    "visibilityConditions": []
                 },
                 {
                     "completeInSeconds": 0,
@@ -5692,13 +5658,7 @@
                     "parentId": "",
                     "type": "Completion",
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeadae24543451782f7b25",
-                            "target": "6afeadae24543451782f7b1f"
-                        }
-                    ]
+                    "visibilityConditions": []
                 },
                 {
                     "conditionType": "HandoverItem",
@@ -5716,13 +5676,7 @@
                         "69b4d5c725998b5696dcaf77"
                     ],
                     "value": 1,
-                    "visibilityConditions": [
-                        {
-                            "conditionType": "CompleteCondition",
-                            "id": "6afeadae24543451782f7b26",
-                            "target": "6afeadae24543451782f7b20"
-                        }
-                    ]
+                    "visibilityConditions": []
                 }
             ],
             "AvailableForStart": [
