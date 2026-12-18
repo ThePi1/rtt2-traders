@@ -5840,18 +5840,6 @@
                     "conditionType": "TraderLoyalty",
                     "dynamicLocale": false,
                     "globalQuestCounterId": "",
-                    "id": "69f946cea49a5754e709dbb6",
-                    "index": 0,
-                    "parentId": "",
-                    "target": "69744632183b55cf9702c987",
-                    "value": 2,
-                    "visibilityConditions": []
-                },
-                {
-                    "compareMethod": ">=",
-                    "conditionType": "TraderLoyalty",
-                    "dynamicLocale": false,
-                    "globalQuestCounterId": "",
                     "id": "69f946d5a49a5754e709dbb7",
                     "index": 0,
                     "parentId": "",
