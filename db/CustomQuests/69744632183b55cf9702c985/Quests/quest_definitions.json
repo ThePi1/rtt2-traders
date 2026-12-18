@@ -467,7 +467,7 @@
         "type": "PickUp"
     },
     "6afeb238aefd9379c8e404c7": {
-        "QuestName": "Poor Mans Propitol",
+        "QuestName": "Poor Man's Propital",
         "_id": "6afeb238aefd9379c8e404c7",
         "acceptPlayerMessage": "6afeb238aefd9379c8e404c7 acceptPlayerMessage",
         "acceptanceAndFinishingSource": "eft",

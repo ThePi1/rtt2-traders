@@ -310,7 +310,7 @@ From quest XP alone, players reach about level 18, 26, 33 and 40 by the end of A
 | L94 | Storyteller | Faster Dayo - Part 2 | Plant 3 stanag 60 round at different spots around reserve Top FLoor Red Gaurd Tower, Black Knight Rooftop Post,White Bishop Rooftop Mortar Position | L93 | Recoil control | `6aca8300a26d5245cb767416` | Needs check | Fixed: the three placements had no zone; now `L94_1`-`L94_3` in step order (`fc2e35a`). Removed "(wip, skip)" from the step texts. |
 | L95 | Storyteller | Faster Dayo - Part 3 | Turn in 20x FIR 60-rounder AK mag (the ice cream cones one) | L94 | Recoil control | `6aca830da26d5245cb767419` | Audited | Typed Completion (`fc2e35a`). |
 | L96 | Storyteller | The Auto Price - Part 1 | Get 5 headshot Scav kills on Woods with the M700 | L32, Q25 | Bolt action rifle levels | `6aca868aa26d5245cb767427` | Audited |  |
-| L97 | Storyteller | The Auto Price - Part 2 | Reach lv3 rep with Price | L96 | Bolt action rifle levels | `6aca86c4a26d5245cb76742a` | Audited | Fixed: asked for standing 3.0; now loyalty level 3 (`73da404`). The step text "Reach lv. with Price" is as intended. |
+| L97 | Storyteller | The Auto Price - Part 2 | Reach lv3 rep with Price | L96 | Bolt action rifle levels | `6aca86c4a26d5245cb76742a` | Audited | Fixed: asked for standing 3.0; now loyalty level 3 (`73da404`). The step text now reads "Reach level 3 loyalty with Price" (2026-12-18). |
 | L98 | Storyteller | The Auto Price - Part 3 | Get 4 headshot kills on raiders on Reserve with the AMX | L97 | Bolt action rifle levels | `6aca86cfa26d5245cb76742d` | Audited |  |
 | L99 | Storyteller | Twenty Five Types of Ammo - Part 1 | Kill 10 PMCs on Interchange with pistols | L32, Q25 | Pistol levels | `6aca8948a26d5245cb767438` | Audited | Built: was an empty shell. 10 PMC pistol kills on Interchange, Pistol skill, [PH] text (`8de90da`). |
 | L100 | Storyteller | Twenty Five Types of Ammo - Part 2 | Kill all 3 Goons with Pistols | L99 | Pistol levels | `6afeb4d8c6a5128fce27c30d` | Built | Built: kill Knight, Big Pipe and Birdeye with pistols. Named with a hyphen to match Part 1 |
@@ -378,7 +378,7 @@ From quest XP alone, players reach about level 18, 26, 33 and 40 by the end of A
 | C2 | Chimera | Brothers in Arms | Kill 3 Rogues on Lighthouse | C1 | XP, 100k RUB | `6a0a9f56dbc8c9a772fad9cc` | Audited | Design says 100k RUB; built with 50k. Left as built. |
 | C3 | Chimera | Bird Hunting | Find Diary in helicopter reserver between dorms | C2 |  | `6a0aa03adbc8c9a772fad9d5` | Audited | Fixed: description and step said Lighthouse; the drive spawns on Reserve, so both now say Reserve. |
 | C4 | Chimera | Back to the Future | Plant a tarkone directors key outside of the locked door on Customs, plant a water room key outside of the dorms water room | C1 |  | `6a0aa34edbc8c9a772fad9e7` | Audited |  |
-| C5 | Chimera | Currency Of War | F/T in 1 120 BP and 1 120 BT | C1 |  | `6a0aa18cdbc8c9a772fad9de` | Audited |  |
+| C5 | Chimera | Currency of War | F/T in 1 120 BP and 1 120 BT | C1 |  | `6a0aa18cdbc8c9a772fad9de` | Audited |  |
 | C6 | Chimera | Loot Lord - Part 1 | Tool werehouse shoreline | C1 |  | `6a0aaf43ee68f3757a5c85e2` | Audited | Unlock status: (complete) |
 | C7 | Chimera | Loot Lord - Part 2 | Train Depot Location (Bunks/PortaPotty) and Hidden Bunker Cultist Circle | C6 |  | `6a0ab08eee68f3757a5c85ec` | Audited |  |
 | C8 | Chimera | Loot Lord - Part 3 | Rogue Hunt/ Sniper Hill spot | C7 |  | `6a0ab234ee68f3757a5c85f7` | Audited |  |
@@ -511,7 +511,7 @@ From quest XP alone, players reach about level 18, 26, 33 and 40 by the end of A
 | N1 | Needle | Soylent Green | Use any ETG | Q13 |  | `6afeb234cb77e2b4b8877a8b` | Needs check | Built: use an eTG-c in raid (a UseItem counter: the client supports it, but no base quest uses one, so check it in game). Starts when Q13 is done; Sheet: Trd LV .24 |
 | N2 | Needle | Soylent Orange | Use any L1 | N1 |  | `6afeb235e23e31936618763b` | Needs check | Built: use an L1 in raid (UseItem counter, as N1) |
 | N3 | Needle | I Can't Aim | Find and Turn In 1 Ledx | Q13 | Xp, Graphics Card | `6afeb23798a1535593639753` | Built | Built: hand in 1 FIR LEDX (either version); rewards a Graphics card as the design asks. Starts when Q13 is done |
-| N4 | Needle | Poor Mans Propitol | Find and Turn in 4 Adrenaline | N3 |  | `6afeb238aefd9379c8e404c7` | Built | Built: hand in 4 FIR Adrenaline injectors |
+| N4 | Needle | Poor Man's Propital | Find and Turn in 4 Adrenaline | N3 |  | `6afeb238aefd9379c8e404c7` | Built | Built: hand in 4 FIR Adrenaline injectors |
 | N5 | Needle | Blue Bloods | Find and turn in 2 Perftorin | N4 |  | `6afeb2395d14cdd6e4e24f65` | Built | Built: hand in 2 FIR Perfotoran |
 | N6 | Needle | Alchemical Magic | Find and turn in 4 meds and 1 Propitol | N5 |  | `6afeb23a85305c13a0bd3eea` | Built | Built: hand in 4 FIR Salewa and 1 FIR Propital (the "4 meds" are my pick: Salewa) |
 | N7 | Needle | Marathon Dose - Part 1 | Transit from Ground Zero to Interchange, survive and extract | Q13 |  | `6afeb23b4b547e3d2395b166` | Needs check | Built: transit Ground Zero to Streets, then Streets to Interchange, then survive and extract on Interchange. Changed from a direct GZ to Interchange transit, which doesn't exist. The game can't require a transit's destination, only its start map |

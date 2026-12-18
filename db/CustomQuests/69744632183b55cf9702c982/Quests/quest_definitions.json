@@ -3727,7 +3727,7 @@
         "type": "PickUp"
     },
     "6a0aa18cdbc8c9a772fad9de": {
-        "QuestName": "Currency Of War",
+        "QuestName": "Currency of War",
         "_id": "6a0aa18cdbc8c9a772fad9de",
         "acceptPlayerMessage": "6a0aa18cdbc8c9a772fad9de acceptPlayerMessage",
         "acceptanceAndFinishingSource": "eft",
