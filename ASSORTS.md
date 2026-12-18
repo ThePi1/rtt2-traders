@@ -34,9 +34,9 @@ Add `--check` to see what would change without writing anything.
 
 | Trader | Theme | Currency | Opens | LL1 | LL2 | LL3 | LL4 | Quest-locked | Total |
 |---|---|---|---|---|---|---|---|---|---|
-| Chimera | Ex-Soviet military and hideout supplies | RUB | Act I (Q3) | 64 | 37 | 35 | 19 | 16 | 155 |
+| Chimera | Ex-Soviet military and hideout supplies | RUB | Act I (Q3) | 64 | 37 | 36 | 19 | 16 | 156 |
 | Xiaoming | Export and grey-market guns, bulk ammo, currency | RUB (sells USD and EUR) | Act I (Q12) | 16 | 13 | 15 | 8 | 11 | 52 |
-| Atlas | Gun parts and Western rifles | USD | Act I (Q11) | 35 | 28 | 24 | 22 | 40 | 109 |
+| Atlas | Gun parts and Western rifles | USD | Act I (Q11) | 35 | 28 | 25 | 22 | 40 | 110 |
 | Price | Consumables, simple armour, hunting gear | RUB | Act I (Q8) | 88 | 59 | 58 | 45 | 37 | 250 |
 | Needle | Stims, painkillers, pistol and SMG ammo, cheap guns | RUB | Act I (Q13) | 33 | 27 | 14 | 13 | 13 | 87 |
 | Weiss | Medicine, Labs and experimental gear | EUR | Act II (after Q16) | 12 | 14 | 16 | 30 | 21 | 72 |
@@ -181,6 +181,7 @@ RUB. Opens in Act I (Q3). Takes over Prapor's guns, ammo and AK parts, and Ragma
 | 3 | Beret (Blue) | Headwear | 26,400 ₽ | 3 |  | Ragman LL3 | `5f60e7788adaa7100c3adb49` | `686e340b6c2a18ed6b0e8aa9` |
 | 3 | Kinda cowboy hat | Headwear | 1× KEKTAPE duct tape | 3 |  | Ragman LL3 | `5aa2b9ede5b5b000137b758b` | `686e34096c2a18ed6b0e89bf` |
 | 3 | Valday PK-120 (1P87) reflex sight | Mod: Collimator | 21,000 ₽ | 7 |  | Prapor LL3 | `5c0505e00db834001b735073` | `686e34656c2a18ed6b0eadc2` |
+| 3 | GP-25 Kostyor 40mm underbarrel grenade launcher | Mod: Launcher | 45,600 ₽ | 2 |  | Mechanic (moved) | `62e7e7bbe6da9612f743f1e0` | `64a2e6f09b9ad2b93b0cab9c` |
 | 3 | AK-12 5.45x39 30-round magazine | Mod: Magazine | 3,747 ₽ | 10 |  | Prapor LL3 | `5bed61680db834001d2c45ab` | `686e34656c2a18ed6b0eadce` |
 | 3 | BelOMO PSO-1M2 4x24 scope | Mod: OpticScope | 20,500 ₽ | 5 |  | Prapor LL3 | `5c82343a2e221644f31c0611` | `686e34676c2a18ed6b0eaf1b` |
 | 3 | KMZ 1P59 3-10x riflescope | Mod: OpticScope | 24,200 ₽ | 2 |  | Prapor LL3 | `5d0a3a58d7ad1a669c15ca14` | `686e34686c2a18ed6b0eaf35` |
@@ -362,6 +363,7 @@ USD. Opens in Act I (Q11). Takes over Mechanic and Peacekeeper: mods, NATO rifle
 | 3 | EOTech 553 holographic sight | Mod: Collimator | 312 $ | 3 |  | Peacekeeper LL3 | `570fd6c2d2720bc6458b457f` | `686e344c6c2a18ed6b0ea340` |
 | 3 | EOTech HHS-1 hybrid sight (Tan) | Mod: Collimator | 454 $ | 5 | A16 Griner! (suggested); vanilla: The Guide | Peacekeeper LL3 | `5c0a2cec0db834001b7ce47d` | `686e344e6c2a18ed6b0ea456` |
 | 3 | FN P90 Ring Sight reflex sight | Mod: Collimator | 128 $ | 5 |  | Mechanic LL3 | `5cebec38d7f00c00110a652a` | `686e343d6c2a18ed6b0e9e1a` |
+| 3 | M203 40mm underbarrel grenade launcher | Mod: Launcher | 459 $ | 2 |  | Mechanic (moved) | `6357c98711fb55120211f7e1` | `64a2e6f09b9ad2b93b0cab9e` |
 | 3 | AR-15 5.56x45 Magpul PMAG 30 GEN M3 STANAG 30-round magazine (FDE) | Mod: Magazine | 27.84 $ | 10 |  | Peacekeeper LL3 | `5d1340b3d7ad1a0b52682ed7` | `686e34526c2a18ed6b0ea5c5` |
 | 3 | SIG Sauer SRD762Ti 7.62x51 sound suppressor | Mod: Silencer | 465 $ | 2 |  | Peacekeeper LL3 | `5fbe7618d6fa9c00c571bb6c` | `686e34546c2a18ed6b0ea6a8` |
 | 3 | Graphics card | Other | 7× Car battery | 3 | A19 Oh, The Games People Play (suggested); vanilla: The Price of Independence | Mechanic LL3 | `57347ca924597744596b4e71` | `686e34466c2a18ed6b0ea0c8` |

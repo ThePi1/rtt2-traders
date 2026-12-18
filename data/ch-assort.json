@@ -2755,6 +2755,17 @@
       }
     },
     {
+      "_id": "a55027aadee78f141f9a6bc0",
+      "_tpl": "62e7e7bbe6da9612f743f1e0",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 20000,
+        "BuyRestrictionMax": 2,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    {
       "_id": "a55027fc85eaae53071ebc75",
       "_tpl": "5bed61680db834001d2c45ab",
       "parentId": "hideout",
@@ -4239,6 +4250,14 @@
         }
       ]
     ],
+    "a55027aadee78f141f9a6bc0": [
+      [
+        {
+          "count": 45600,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
     "a55027fc85eaae53071ebc75": [
       [
         {
@@ -4627,6 +4646,7 @@
     "a550271c3850e0772ce3bf02": 3,
     "a55027017189e54362ffa3b0": 3,
     "a55027d4e700fc0d8934fa45": 3,
+    "a55027aadee78f141f9a6bc0": 3,
     "a55027fc85eaae53071ebc75": 3,
     "a5502787b2fb3fab9a9c43d4": 3,
     "a5502769588d30f982cb5a60": 3,
