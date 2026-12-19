@@ -3769,7 +3769,13 @@
                         "69afb77d9bd526e56c0c34d7"
                     ],
                     "value": 1,
-                    "visibilityConditions": []
+                    "visibilityConditions": [
+                        {
+                            "conditionType": "CompleteCondition",
+                            "id": "6afeb1478cdb28cc9fa9b95f",
+                            "target": "6afeb1478cdb28cc9fa9b95d"
+                        }
+                    ]
                 },
                 {
                     "completeInSeconds": 0,
@@ -3807,7 +3813,13 @@
                     "parentId": "",
                     "type": "Completion",
                     "value": 1,
-                    "visibilityConditions": []
+                    "visibilityConditions": [
+                        {
+                            "conditionType": "CompleteCondition",
+                            "id": "6afeb1478cdb28cc9fa9b960",
+                            "target": "6afeb1478cdb28cc9fa9b95e"
+                        }
+                    ]
                 },
                 {
                     "conditionType": "HandoverItem",
