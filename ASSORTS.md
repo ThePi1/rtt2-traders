@@ -505,7 +505,7 @@ RUB. Opens in Act I (Q8). Takes over Jaeger's shotguns, hunting ammo, mods and f
 | 2 | Interceptor OTV body armor (UCP) | Armour (class 4) | 1× Golden rooster figurine | 2 | P6 New Money (suggested); vanilla: Minibus | Ragman LL2 | `64abd93857958b4249003418` | `686e340b6c2a18ed6b0e8af0` |
 | 2 | NFM THOR Concealable Reinforced Vest body armor | Armour (class 4) | 2× Slim diary | 2 | P9 Table for Two (suggested); vanilla: Database - Part 1 | Ragman LL2 | `609e8540d5c319764c2bc2e9` | `686e340a6c2a18ed6b0e8a6c` |
 | 2 | Hazard 4 Pillbox backpack (Black) | Backpack | 1× Horse figurine | 1 |  | Ragman LL2 | `60a2828e8689911a226117f9` | `686e340a6c2a18ed6b0e8a44` |
-| 2 | Hazard 4 Takedown sling backpack (MultiCam) | Backpack | 30,100 ₽ | 5 | P10 Vlone Vever (suggested); vanilla: The Blood of War - Part 1 | Ragman LL2 | `6038d614d10cbf667352dd44` | `686e340b6c2a18ed6b0e8afc` |
+| 2 | Hazard 4 Takedown sling backpack (MultiCam) | Backpack | 30,100 ₽ | 5 | P8 Check Please (suggested); vanilla: The Blood of War - Part 1 | Ragman LL2 | `6038d614d10cbf667352dd44` | `686e340b6c2a18ed6b0e8afc` |
 | 2 | LBT-1476A 3Day Pack (MultiCam Alpine) | Backpack | 1× Cordura polyamide fabric | 2 |  | Ragman LL2 | `67458794e21e5d724e066976` | `686e340c6c2a18ed6b0e8bef` |
 | 2 | LBT-8005A Day Pack backpack (MultiCam Black) | Backpack | 24,500 ₽ | 2 |  | Peacekeeper LL2 | `5e9dcf5986f7746c417435b3` | `686e34526c2a18ed6b0ea5da` |
 | 2 | Tehinkom RK-PT-25 patrol backpack (EMR) | Backpack | 30,400 ₽ | 3 |  | Ragman LL2 | `656ddcf0f02d7bcea90bf395` | `686e340c6c2a18ed6b0e8b77` |
@@ -515,7 +515,7 @@ RUB. Opens in Act I (Q8). Takes over Jaeger's shotguns, hunting ammo, mods and f
 | 2 | Rye croutons | Food | 1× Emelya rye croutons | 3 |  | Therapist LL2 | `57347d3d245977448f7b7f61` | `686e34726c2a18ed6b0eb4a2` |
 | 2 | 6B47 Ratnik-BSh helmet (EMR Arctic cover) | Headwear (class 3) | 2× Ox bleach | 2 |  | Ragman LL2 | `6745895717824b1ec20570a6` | `686e340c6c2a18ed6b0e8c09` |
 | 2 | 6B47 Ratnik-BSh helmet (Olive Drab) | Headwear (class 3) | 39,100 ₽ | 8 |  | Prapor LL2 | `5a7c4850e899ef00150be885` | `686e34636c2a18ed6b0ead12` |
-| 2 | DevTac Ronin ballistic helmet | Headwear (class 3) | 77,800 ₽ | 2 | P8 Check Please (suggested); vanilla: Corporate Secrets | Mechanic LL2 | `66bdc28a0b603c26902b2011` | `686e34476c2a18ed6b0ea154` |
+| 2 | DevTac Ronin ballistic helmet | Headwear (class 3) | 77,800 ₽ | 2 | P10 Vlone Vever (suggested); vanilla: Corporate Secrets | Mechanic LL2 | `66bdc28a0b603c26902b2011` | `686e34476c2a18ed6b0ea154` |
 | 2 | Galvion Caiman Hybrid helmet (Grey) | Headwear (class 3) | 55,500 ₽ | 1 | P9 Table for Two (suggested); vanilla: Revision - Streets of Tarkov | Peacekeeper LL2 | `5f60b34a41e30a4ab12a6947` | `686e34576c2a18ed6b0ea834` |
 | 2 | LShZ lightweight helmet (Olive Drab) | Headwear (class 3) | 35,700 ₽ | 4 |  | Ragman LL2 | `5b432d215acfc4771e1c6624` | `686e34096c2a18ed6b0e8990` |
 | 2 | MSA ACH TC-2001 MICH Series helmet (Olive Drab) | Headwear (class 4) | 56,400 ₽ | 5 | P7 In Another Life (suggested); vanilla: Wet Job - Part 2 | Peacekeeper LL2 | `5d5e7d28a4b936645d161203` | `686e34506c2a18ed6b0ea50e` |

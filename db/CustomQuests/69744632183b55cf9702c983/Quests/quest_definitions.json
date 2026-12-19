@@ -1906,46 +1906,16 @@
                         "regular",
                         "pve"
                     ],
-                    "id": "a550277c3812a493beb3f9b3",
+                    "id": "a55027ba74f60990ba665274",
                     "isHidden": false,
                     "items": [
                         {
-                            "_id": "a5502748c585d2c97c76e9aa",
-                            "_tpl": "66bdc28a0b603c26902b2011"
-                        },
-                        {
-                            "_id": "a55027f0af4c816bea66a8f5",
-                            "_tpl": "66bdc2ea8cbd597c9c2f9360",
-                            "parentId": "a5502748c585d2c97c76e9aa",
-                            "slotId": "Helmet_top"
-                        },
-                        {
-                            "_id": "a55027271d84db5580fc4e14",
-                            "_tpl": "66bdc2e25f17154509115d1e",
-                            "parentId": "a5502748c585d2c97c76e9aa",
-                            "slotId": "Helmet_back"
-                        },
-                        {
-                            "_id": "a55027385a4023751f971441",
-                            "_tpl": "66bdc2d051aa8c345646d03f",
-                            "parentId": "a5502748c585d2c97c76e9aa",
-                            "slotId": "helmet_eyes"
-                        },
-                        {
-                            "_id": "a55027a614956e0be5188d95",
-                            "_tpl": "66bdc2d9408f1e66eb4fd957",
-                            "parentId": "a5502748c585d2c97c76e9aa",
-                            "slotId": "helmet_jaw"
-                        },
-                        {
-                            "_id": "a550274e3f45e9685bfe2bcc",
-                            "_tpl": "66bdc2c90b603c26902b2018",
-                            "parentId": "a5502748c585d2c97c76e9aa",
-                            "slotId": "Helmet_ears"
+                            "_id": "a55027e375e70429bd6b2a22",
+                            "_tpl": "6038d614d10cbf667352dd44"
                         }
                     ],
                     "loyaltyLevel": 2,
-                    "target": "a5502748c585d2c97c76e9aa",
+                    "target": "a55027e375e70429bd6b2a22",
                     "traderId": "69744632183b55cf9702c983",
                     "type": "AssortmentUnlock",
                     "unknown": false
@@ -2649,16 +2619,46 @@
                         "regular",
                         "pve"
                     ],
-                    "id": "a55027ba74f60990ba665274",
+                    "id": "a550277c3812a493beb3f9b3",
                     "isHidden": false,
                     "items": [
                         {
-                            "_id": "a55027e375e70429bd6b2a22",
-                            "_tpl": "6038d614d10cbf667352dd44"
+                            "_id": "a5502748c585d2c97c76e9aa",
+                            "_tpl": "66bdc28a0b603c26902b2011"
+                        },
+                        {
+                            "_id": "a55027f0af4c816bea66a8f5",
+                            "_tpl": "66bdc2ea8cbd597c9c2f9360",
+                            "parentId": "a5502748c585d2c97c76e9aa",
+                            "slotId": "Helmet_top"
+                        },
+                        {
+                            "_id": "a55027271d84db5580fc4e14",
+                            "_tpl": "66bdc2e25f17154509115d1e",
+                            "parentId": "a5502748c585d2c97c76e9aa",
+                            "slotId": "Helmet_back"
+                        },
+                        {
+                            "_id": "a55027385a4023751f971441",
+                            "_tpl": "66bdc2d051aa8c345646d03f",
+                            "parentId": "a5502748c585d2c97c76e9aa",
+                            "slotId": "helmet_eyes"
+                        },
+                        {
+                            "_id": "a55027a614956e0be5188d95",
+                            "_tpl": "66bdc2d9408f1e66eb4fd957",
+                            "parentId": "a5502748c585d2c97c76e9aa",
+                            "slotId": "helmet_jaw"
+                        },
+                        {
+                            "_id": "a550274e3f45e9685bfe2bcc",
+                            "_tpl": "66bdc2c90b603c26902b2018",
+                            "parentId": "a5502748c585d2c97c76e9aa",
+                            "slotId": "Helmet_ears"
                         }
                     ],
                     "loyaltyLevel": 2,
-                    "target": "a55027e375e70429bd6b2a22",
+                    "target": "a5502748c585d2c97c76e9aa",
                     "traderId": "69744632183b55cf9702c983",
                     "type": "AssortmentUnlock",
                     "unknown": false
