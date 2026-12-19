@@ -205,7 +205,7 @@ Atlas trades in dollars and Weiss in euros. Xiaoming sells both currencies at LL
 | Weiss | S9 (Act II) | S12 (Act IV; Act II with side quests) | S19 (Act IV) |
 | Voron | V5 (Act III) | V10 (Act III) | V15 (Act IV) |
 
-From quest XP alone, players reach about level 18, 26, 33 and 40 by the end of Acts I–IV. **L32 Domain Expansion** needs LL2 with every trader except Voron, so it finishes around the middle of Act II.
+From quest XP alone, players reach about level 18, 26, 33 and 40 by the end of Acts I–IV. **L32 Domain Expansion** needs LL2 with every trader except Voron and Weiss, so it finishes around the middle of Act II.
 
 **Trader stock.** What each trader sells, and which quests unlock what, is in [ASSORTS.md](ASSORTS.md). `tools/build_assorts.py` writes it into the assorts, quest assorts and `AssortmentUnlock` rewards, so a quest's Reward column here doesn't list those unlocks.
 
